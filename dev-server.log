@@ -1,0 +1,20 @@
+
+> tempp11@0.1.0 dev
+> next dev
+
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3001
+- Network:       http://192.168.1.9:3001
+
+✓ Starting...
+Creating turbopack project {
+  dir: 'D:\\TRINIX\\PROJECTS\\DEVX ELEMENTS\\TRAVEL\\tempp11',
+  testMode: true
+}
+✓ Ready in 6s
+○ Compiling / ...
+ GET / 200 in 19.6s (compile: 15.9s, render: 3.7s)
+○ Compiling /portal/agent ...
+ GET /portal/agent 200 in 4.1s (compile: 3.7s, render: 359ms)
+
+D:\TRINIX\PROJECTS\DEVX ELEMENTS\TRAVEL\tempp11>

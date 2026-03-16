@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# TRINIX Estates
 
-## Getting Started
+Modern real estate website and CRM platform built with Next.js, TypeScript, and Tailwind CSS.
 
-First, run the development server:
+## Included surfaces
+- Public website
+  - Home, property search, property detail, agents, offices, resources, account, documentation hub
+- Super Admin portal
+  - Executive metrics, office comparison, agent oversight, compliance alerts, transaction visibility
+- Agent portal
+  - Listing dashboard, CRM queue, showing agenda, transaction pipeline, mobile workflow notes
+- Analytics dashboard
+  - Market metrics, funnel analysis, rankings, traffic analytics, report library
+- Demo APIs
+  - `GET /api/properties`
+  - `GET /api/properties/[slug]`
+  - `GET /api/agents`
+  - `GET /api/dashboard`
 
+## Run locally
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Validation
+```bash
+npm run lint
+npm run build
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Documentation
+- `docs/architecture.md`
+- `docs/api.md`
+- `docs/deployment.md`
+- `docs/training.md`
+- `docs/maintenance.md`
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Notes
+- Current data is mocked in `src/lib/data.ts`
+- Visual assets are local SVGs in `public/assets/`
+- The app is ready to be extended with auth, a database, MLS sync, payments, and e-signature integrations

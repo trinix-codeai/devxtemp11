@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#315742" />
+      <stop offset="100%" stop-color="#e6dac5" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" rx="50" fill="url(#g)" />
+  <rect x="170" y="190" width="860" height="500" rx="32" fill="rgba(255,255,255,0.14)" />
+  <rect x="250" y="230" width="280" height="380" fill="rgba(15,25,35,0.28)" />
+  <rect x="570" y="280" width="170" height="330" fill="rgba(15,25,35,0.23)" />
+  <rect x="770" y="240" width="160" height="370" fill="rgba(15,25,35,0.2)" />
+  <text x="110" y="780" font-family="Georgia, serif" font-size="84" fill="white">Austin Office</text>
+</svg>
